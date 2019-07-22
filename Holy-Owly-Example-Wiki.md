@@ -8,7 +8,7 @@ This wiki provides an guide for Holy Owly coaches. See below for more details:
 
 [Session 1: before a Skype session](https://github.com/LegalEd/holyowly/wiki/Section-1:-before-a-Skype-session)
 
-Section 2: during a Skype session
+[Section 2: during a Skype session](https://github.com/LegalEd/holyowly/wiki/Section-2:-during-a-Skype-session)
 
 Section 3: after a Skype session
 
