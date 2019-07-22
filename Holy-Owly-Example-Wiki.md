@@ -2,6 +2,8 @@
 
 Bonjour à tous!/Hello everyone!
 
+![](www.holyowly.fr/img/page_02_graphisme.png)
+
 Bienvenue sur le wiki de Holy Owly (HO). Hello and welcome to the Holy Owly Wiki
 
 This wiki provides an guide for Holy Owly coaches. See below for more details:
