@@ -6,7 +6,7 @@ Bienvenue sur le wiki de Holy Owly (HO). Hello and welcome to the Holy Owly Wiki
 
 This wiki provides an guide for Holy Owly coaches. See below for more details:
 
-Section 1: before a Skype session
+[Session 1: before a Skype session](https://github.com/LegalEd/holyowly/wiki/Section-1:-before-a-Skype-session)
 
 Section 2: during a Skype session
 
