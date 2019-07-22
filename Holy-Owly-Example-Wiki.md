@@ -2,7 +2,7 @@
 
 Bonjour à tous!/Hello everyone!
 
-![](www.holyowly.fr/img/page_02_graphisme.png)
+![coach](https://www.holyowly.fr/img/49_7_image_1/titre-coach.jpg)
 
 Bienvenue sur le wiki de Holy Owly (HO). Hello and welcome to the Holy Owly Wiki
 
