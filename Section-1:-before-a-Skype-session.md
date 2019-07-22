@@ -1,0 +1,1 @@
+A guide for HO coaches on what to do before a Skype session
