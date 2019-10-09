@@ -13,7 +13,7 @@ If you do not fall within any of these criteria, get in touch with the Holy Owly
 ### How do I become self-employed?
 * You must register online with the [Centre de Formalités des Entreprises (CFE)](https://www.cfe.urssaf.fr/autoentrepreneur/CFE_Bienvenue).
 * You must choose your professional activity as **self-employed**.
-* You will need a SIREN / SIRET number. This is automatically assigned to you once you have registered with the CFE and sent to you by the INSEE.
+* You will need a SIREN / SIRET number. This is automatically assigned to you once you have registered with the CFE and sent to you by the INSEE. To find out more about how to obtain a SIREN / SIRET number, click [here](https://www.service-public.fr/professionnels-entreprises/vosdroits/F32135).
 
 You should receive an email confirming your registration as a self-employed person within 48 hours. You must then wait 10 days before becoming officially self-employed.
 
