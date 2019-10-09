@@ -8,6 +8,9 @@ To establish yourself as self-employed in France, there are a few steps you need
 * You must have French citzenship or citizenship with another European Union country. If you are a citizen of a country outside the EU, it is possible to become self-employed (you must have a valid residence permit (temporary or permanent) and justify your certificate by a French equivalence diploma).
 
 ### How do I become self-employed?
-* You must register online with the [Centre de Frmalités des Entreprises (CFE)](https://www.cfe.urssaf.fr/autoentrepreneur/CFE_Bienvenue).
+* You must register online with the [Centre de Formalités des Entreprises (CFE)](https://www.cfe.urssaf.fr/autoentrepreneur/CFE_Bienvenue).
 * You must choose your professional activity as **self-employed**.
 * You will need a SIREN / SIRET number. This is automatically assigned to you once you have registered with the CFE
+
+
+COnfused? Check out the [glossary](https://github.com/LegalEd/holyowly/wiki/Glossary) for more information.
