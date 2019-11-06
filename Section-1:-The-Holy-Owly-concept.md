@@ -17,12 +17,19 @@ Starting from 3 years old, children progress from level to level based on their 
 ![](https://abouturdulanguage.files.wordpress.com/2014/04/tips-to-learn-urdu-as-a-second-language.jpg?w=500&h=339)
 
 **Discover**: the child discovers three words or sentences that s/he learns thanks to images, sounds and text.
+
 **Repeat**: the child repeats the words or sentences on her/his own with the help of the integrated vocal recognition software.
+
 **Choose**: the child hears a word or sentence and must choose the correct corresponding image.
+
 **Classify**: the child must classify the images according to the sequence of words or to the sentence s/he hears.
+
 **Memorize**: the child must either put the images in the correct order or put the words in the correct order to form the appropriate sentence.
+
 **Play**: the child discovers a new game every day.
+
 **Check**: the child checks whether they have assimilated the vocabulary, the child repeats the vocabulary again and, for those who can read, the child must complete the words/sentence or rewrite them entirely. 
+
 
 
  Watch the Youtube [video](https://www.youtube.com/watch?v=93gD-fuqGO4#action=share) for a short demonstration.
