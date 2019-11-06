@@ -10,18 +10,23 @@ A skype call is 15 minutes. It’s really important to respect the time limit by
 
 
 **What do I help them with?**
+
 In addition to reviewing the material of the week or week before, your role is to help them evaluate their own skills and progress. As a native English speaker, you are focussing on pronunciation and sentence construction.
 
 
 **What language should I speak?**
+
 **English** of course! Use **French** only when something is not understood properly.
 
 
 **What happens if we review the material quickly?**
+
 If there is some time left during the session, try to expand on the material of the week using the images and sentences in question to guide you.
 
-For example, for the theme "Let's describe people", you could ask the child not just about hair colour or eye colour - expand in a longer sentence "She has long wavy blond hair and brown eyes".
+For example, for the theme "Let's describe people", you could ask the child not just about hair colour or eye colour - expand into a longer sentence "She has long wavy blond hair **and** brown eyes".
 
 ![](https://www.fluentu.com/blog/spanish/wp-content/uploads/sites/2/2017/09/spanish-adjectives-for-people-e1506303937639.jpg)
 
 With the theme "My hobbies", you could ask them about their own hobbies, or the hobbies of their siblings and parents, or what they like, don't like, hate or love.
+
+![](https://resumecvwriter.com/static/img/regular/hobbies%20in%20resume.jpg)
