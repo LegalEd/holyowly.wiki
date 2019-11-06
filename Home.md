@@ -10,13 +10,15 @@ Section 1: The Holy Owly concept
 
 Section 2: Starting out as a Holy Owly coach
 
-Section 3: Before a Skype session
+Section 3: Roles and objective of a Holy Owly coach
 
-Section 4: During a Skype session
+Section 4: Before a Skype session
 
-Section 5: After a Skype Session
+Section 5: During a Skype session
 
-Section 6: Invoicing
+Section 6: After a Skype Session
 
-Section 7: FAQs
+Section 7: Invoicing
+
+Section 8: FAQs
 
