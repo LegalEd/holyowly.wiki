@@ -8,7 +8,7 @@ This wiki is here to help during the entire process. If you have any questions, 
 
 [Section 1: Starting out as a Holy Owly coach (admin)](https://github.com/LegalEd/holyowly/wiki/Section-1:-Starting-out-as-a-Holy-Owly-coach-(admin))
 
-Section 2: The Holy Owly concept
+[Section 2: The Holy Owly concept](https://github.com/LegalEd/holyowly/wiki/Section-2:-The-Holy-Owly-concept)
 
 Section 3: Roles and objective of a Holy Owly coach
 
