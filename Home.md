@@ -6,9 +6,9 @@ You are now a coach for **Holy Owly**! An exciting new linguistic adventure awai
 
 This wiki is here to help during the entire process. If you have any questions, have any feedback, please pass it on and we will amend the wiki accordingly.
 
-Section 1: The Holy Owly concept
+Section 1: Starting out as a Holy Owly coach
 
-Section 2: Starting out as a Holy Owly coach
+Section 2: The Holy Owly concept
 
 Section 3: Roles and objective of a Holy Owly coach
 
