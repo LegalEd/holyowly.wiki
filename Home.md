@@ -1,4 +1,4 @@
-Welcome to the **Holy Owly** [**wiki**](https://github.com/LegalEd/holyowly/wiki/Holy-Owly-Example-Wiki)!
+Welcome to the **Holy Owly** [**wiki**]!
 
 ![](https://www.holyowly.fr/img/page_05_chouette.png)
 
