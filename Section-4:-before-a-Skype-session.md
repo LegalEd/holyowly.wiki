@@ -13,3 +13,10 @@ During a Skype session, you share your screen with the child via Skype. To do so
 ![](https://mk0softwarehowd792u9.kinstacdn.com/wp-content/uploads/share-screen-skype8.png)
 
 Where do I access the content to share with the child?
+
+1. Go to the [Holy Owly](https://www.holyowly.fr/) homepage.
+2. Click on the [Mon Compte](https://account.holyowly.fr/php/utilisateur/connexion.php) tab on the top bar.
+3. Enter the username **coach@holyowly.fr** and password **coach** and click on **Connexion**.
+4. On the left-hand side menu, select **Contenu pédagogique**.
+5. On the **Fiches pédagogiques** page, enter the child's surname and click on **Rechercher**.
+6. A list of the different themes the child has studied throughout her/his studies with Holy Owly will appear below (please note that, if the family has multiple children studying with Holy Owly, all of the their names will appear). Select the appropriate theme by clicking on the relevant blue icon (for the page you will share with the child) or the red icon (for the page with the appropriate vocabulary and/or sentences).
