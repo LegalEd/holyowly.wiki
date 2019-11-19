@@ -29,10 +29,12 @@ During a Skype session, you share your screen with the child via Skype. To do so
 * A glass of water is always helpful.
 * Any additional physical materials you may use during a session.
 
-### When should I connect to Skype prior to the start of the session?
-We recommend connecting about 5 minutes before the start of your session. This gives you time to boot up your computer, plug in your headset and microphone, log in to Skype, test your webcam and microphone via the Skype settings page (under Audio & Video), and load up the Holy Owly page with the relevant teaching content.
+### When should I be ready prior to the start of the session?
+We recommend getting set about 5 minutes before the start of your session. 
 
-### Who connects with whom when it time to start?
+This gives you time to boot up your computer, plug in your headset and microphone, log in to Skype, test your webcam and microphone via the Skype settings page (under Audio & Video), and load up the Holy Owly page with the relevant teaching content.
+
+### Who connects with whom?
 We always recommend that the coach initiates the Skype call by clicking on the relevant Skype ID and clicking on the video camera icon.
 
 ![](http://jsmwebsolutions.com/blog/wp-content/uploads/2016/08/How-to-do-Video-Call-on-Skype.png)
