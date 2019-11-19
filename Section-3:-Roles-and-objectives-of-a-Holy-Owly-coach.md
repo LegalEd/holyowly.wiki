@@ -1,25 +1,25 @@
-**How long is a Skype session?**
+###How long is a Skype session?
 
 A skype call is 15 minutes. It’s really important to respect the time limit by not reducing or overlapping onto other sessions. You must start your skype session on time and respect the time slots.
 
-**What material do I need to cover?**
+### What material do I need to cover?
 - If the skype session is on a **Monday, Tuesday, Wednesday, Thursday or Friday**, you must review what the children have done the **week before**.
 
  
 - If the skype session is on a **Saturday**, you must review what the children have done during the **week**.
 
 
-**What do I help them with?**
+### What do I help them with?
 
 In addition to reviewing the material of the week or week before, your role is to help them evaluate their own skills and progress. As a native English speaker, you are focussing on pronunciation and sentence construction.
 
 
-**What language should I speak?**
+### What language should I speak?
 
 **English** of course! Use **French** only when something is not understood properly.
 
 
-**What happens if we review the material quickly?**
+### What happens if we review the material quickly?
 
 If there is some time left during the session, try to expand on the material of the week using the images and sentences in question to guide you.
 
