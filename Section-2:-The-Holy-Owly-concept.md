@@ -30,7 +30,10 @@ Starting from 3 years old, children progress from level to level based on their 
 
 **Check**: the child checks whether they have assimilated the vocabulary, the child repeats the vocabulary again and, for those who can read, the child must complete the words/sentence or rewrite them entirely. 
 
+![](https://i.ytimg.com/vi/u6OFrwo6jZo/maxresdefault.jpg)
+
+
+Watch the Youtube [video](https://www.youtube.com/watch?v=93gD-fuqGO4#action=share) for a short demonstration.
 
 ![](https://68ef2f69c7787d4078ac-7864ae55ba174c40683f10ab811d9167.ssl.cf1.rackcdn.com/youtube-icon_128x128.png)
 
- Watch the Youtube [video](https://www.youtube.com/watch?v=93gD-fuqGO4#action=share) for a short demonstration.
