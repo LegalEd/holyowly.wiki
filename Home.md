@@ -20,7 +20,7 @@ Section 6: During a Skype session
 
 Section 7: After a Skype Session
 
-Section 8: Invoicing
+[Section 8: Invoicing](https://github.com/LegalEd/holyowly/wiki/Section-8:-Invoicing)
 
 Section 8: FAQs
 
