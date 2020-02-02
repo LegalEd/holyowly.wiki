@@ -22,5 +22,5 @@ This wiki is here to help during the entire process. If you have any questions, 
 
 [Section 8: Invoicing](https://github.com/LegalEd/holyowly/wiki/Section-8:-Invoicing)
 
-Section 9: FAQs
+[Section 9: FAQs](https://github.com/LegalEd/holyowly/wiki/Section-9:-FAQs)
 
