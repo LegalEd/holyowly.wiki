@@ -4,7 +4,7 @@ You are expected to submit monthly invoices for your Holy Owly coaching work.
 
 There is no invoice template provided by Holy owly, but you can find standard templates online to help you structure your own invoice using a spreadsheet.
 
-![](https://cdn.vertex42.com/ExcelTemplates/Images/excel-invoice-template.png)
+![](https://www.invoiceberry.com/img/homepage/free_invoice_templates/screenshot_invoiceberry_invoice_template_4.jpg)
 
 You will **need** to include the following information:
 * Your own details (address, telephone number, etc), including your SIREN/SIRET number
