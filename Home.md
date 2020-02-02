@@ -12,13 +12,15 @@ This wiki is here to help during the entire process. If you have any questions, 
 
 [Section 3: Roles and objectives of a Holy Owly coach](https://github.com/LegalEd/holyowly/wiki/Section-3:-Roles-and-objectives-of-a-Holy-Owly-coach)
 
-[Section 4: Before a Skype session](https://github.com/LegalEd/holyowly/wiki/Section-4:-before-a-Skype-session)
+Section 4: What I need to know and do before starting to coach
 
-Section 5: During a Skype session
+[Section 5: Before a Skype session](https://github.com/LegalEd/holyowly/wiki/Section-4:-before-a-Skype-session)
 
-Section 6: After a Skype Session
+Section 6: During a Skype session
 
-Section 7: Invoicing
+Section 7: After a Skype Session
+
+Section 8: Invoicing
 
 Section 8: FAQs
 
