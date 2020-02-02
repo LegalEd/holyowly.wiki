@@ -16,8 +16,7 @@ This wiki is here to help during the entire process. If you have any questions, 
 
 [Section 5: Before a Skype session](https://github.com/LegalEd/holyowly/wiki/Section-4:-before-a-Skype-session)
 
-Section 6: During a Skype session
-
+[During a Skype session](https://github.com/LegalEd/holyowly/wiki/Section-6:-During-a-Skype-session)
 [After a Skype session](https://github.com/LegalEd/holyowly/wiki/Section-7:-After-a-Skype-session)
 
 [Section 8: Invoicing](https://github.com/LegalEd/holyowly/wiki/Section-8:-Invoicing)
