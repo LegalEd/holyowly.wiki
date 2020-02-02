@@ -10,7 +10,6 @@ With your weekly timetable, you will have the timings for each session along wit
 
 During a Skype session, you share your screen with the child via Skype. To do so, you will need to work with a PC or Mac. For example, you cannot share screens using the iPad Skype app.
 
-
 ### Where do I access the content to share with the child?
 
 1. Go to the [Holy Owly](https://www.holyowly.fr/) homepage.
