@@ -1,12 +1,24 @@
 ![](https://www.holyowly.fr/img/page_03_picto_01.png)
 
 ### 1. Starting the call
-Always start by saying hello and asking the child how they are.
+By this stage, you will have added to the child's parent or carer to your contacts list. Find them on your contacts list on the left-hand side of your screen. Double-click on their name to bring up your call history.
+
+![](https://i.ytimg.com/vi/cPWSDqXUyFM/maxresdefault.jpg)
+
+You then need to click on the video icon to start the video call. If you click on the phone call, it will start an audio-only call.
+
+![](https://jsmwebsolutions.com/blog/wp-content/uploads/2016/08/How-to-do-Video-Call-on-Skype.png)
+
+Once they have answered, say hello and ask the child how they are.
 
 ### 2. Sharing your screen
 Share your screen with the child and make sure they can see it. For example, ask if they can see your mouse moving across the screen.
 
 You may need to ask this in French. 
+
+![](https://mk0softwarehowd792u9.kinstacdn.com/wp-content/uploads/share-screen-skype8.png)
+
+Once you have shared your screen, your screen will have a yellow line all around it.
 
 ### 3. Checking the content for the week
 You will already have the relevant content ready for the session but it is always worth checking with the child if this is indeed the relevant content for this week. They may tell you that they didn't have time to finish the week for example.
