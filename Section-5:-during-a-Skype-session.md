@@ -1,7 +1,7 @@
 ![](https://www.holyowly.fr/img/page_03_picto_01.png)
 
 ### 1. Starting the call
-By this stage, you will have added to the child's parent or carer to your contacts list. Find them on your contacts list on the left-hand side of your screen. Double-click on their name to bring up your call history.
+By this stage, you will have added to the child's parent or carer to your contacts list. Find them on your contacts list on the left-hand side of your screen. Double-click on their name or Skype ID to bring up your call history.
 
 ![](https://i.ytimg.com/vi/cPWSDqXUyFM/maxresdefault.jpg)
 
