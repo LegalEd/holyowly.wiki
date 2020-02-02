@@ -1,4 +1,4 @@
-###How long is a Skype session?
+### How long is a Skype session?
 
 A skype call is 15 minutes. It’s really important to respect the time limit by not reducing or overlapping onto other sessions. You must start your skype session on time and respect the time slots.
 
