@@ -2,7 +2,7 @@
 
 You are expected to submit monthly invoices for your Holy Owly coaching work.
 
-There is no invoice template provided by Holy owly, but you can find standard templates online to help you structure your own invoice using a spreadsheet.
+There is no invoice template provided by Holy Owly, but you can find standard templates online to help you structure your own invoice using a spreadsheet.
 
 ![](https://www.invoiceberry.com/img/homepage/free_invoice_templates/screenshot_invoiceberry_invoice_template_4.jpg)
 
