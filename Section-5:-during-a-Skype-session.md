@@ -14,9 +14,9 @@ You will already have the relevant content ready for the session but it is alway
 Again, you may need to ask this in French.
 
 ### 4. Displaying the relevant page
-You will be sharing the page with the content all jumbled up (i.e. not ordered Day 1 to Day 6). However, the content for one day will be found on the same line.
+You will be sharing the page with the content all jumbled up (i.e. not ordered Day 1 to Day 6). However, the content for one day will all be found on the same line.
 
-Please make sure you are displaying the content without the text. Otherwise, it would be too ea
+Please make sure you are displaying the content without the text. Otherwise, it would be too easy!
 
 ### 5. Starting the coaching
 As you become a more estabished Holy Owly coach, you will no doubt find your rhythm and style. You may like to look at the content for each day in the relevant order (Day 1, then Day 2, then Day 3, etc) and scroll up and down the page. Or you may prefer to mix it up. This is entirely up to you.
@@ -45,3 +45,10 @@ With the theme "My hobbies", you could ask them about their own hobbies, or the 
 In general, please make use of image stores such as [Google Images](https://www.google.com/imghp) to ellicit further information from your student. You're looking at favourite foods - show them images of different fruit and vegetables and ask them what they like.
 
 If you're feeling creative, why not use actual objects found in your home to further enhance your session?
+
+### 6. Finishing the session
+Within the allocated 15 minute session, you have hopefully covered the material of the week. You may have managed to expand on the material, or you may have not time to go any further. On the other hand, you may have had the opportunity to review material from previous sessions. Wherever you may have left it, it's now time to wrap up, say goodbye and see you next week.
+
+Once the formalities taken care of, you can hang up by clicking on the red phone icon.
+
+![](https://s3.amazonaws.com/libapps/accounts/7479/images/skypeendcall.PNG)
