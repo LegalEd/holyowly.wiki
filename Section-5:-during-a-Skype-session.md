@@ -42,7 +42,7 @@ In general, we recommend repeating the correct answers in any case as hearing th
 
 Work your way through all the different images in the order that seems appropriate to you.
 
-### What happens if we review the material quickly?
+## What happens if we review the material quickly?
 
 If there is some time left during the session, try to expand on the material of the week using the images and sentences in question to guide you.
 
