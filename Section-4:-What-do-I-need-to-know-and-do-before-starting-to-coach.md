@@ -1,34 +1,14 @@
-### The shared Google Calendar
+### The Holy Owly Back Office
 
-All coaches are expected to add their availabilities for coaching sessions two weeks in advance. For this, you will need to have a Google account.
+The Holy Owly Back Office is a useful repository for coaches: it houses your personal profile, your availabilities and your reserved Skype sessions.
 
-If you don't already have one, you will need to create on by clicking on this [link](https://accounts.google.com/signup/v2/webcreateaccount?continue=https%3A%2F%2Faccounts.google.com%2FManageAccount&flowName=GlifWebSignIn&flowEntry=SignUp). Please note that you do not need to have a Gmail email address to create a Google account.
-
-A member of the Holy Owly will send you an email invitation to join the shared Google calendar called **Agenda des Coachs**. Click on the link asking you to add the calendar. This will then take you the Google Calendar page where you will be asked to add the calendar to your existing Google Calendar.
-
-You can now add your availabilities to the shared calendar, which should appear under the name **Valentin Gastel**. You can easily edit the name under which the shared calendar is displayed.
-
-To do so, you will need to:
-* Create a calendar entry
-* Add a title to your entry
-* Select the relevant date and time (using the French GMT +1 time zone)
-* Select the relevant calendar (i.e. Valentin Gastel).
-
-Make sure you save your entry at the end.
-
-![](https://it.uni.edu/sites/default/files/zoomcalendar-1.png)
-
-![](https://www.calendar.com/wp-content/uploads/2018/04/create-event-website-miniform.png)
-
-If you cannot see the shared calendar, make the relevant calendar is visible by selecting it on your left-hand drop-down list. It should appear under **Other calendars**.
-
-![](https://zappy.zapier.com/6BD156BD-3220-444A-BFF0-BA62F68DAD2D.png)
+Please refer to Section xx on how to use the Back Office.
 
 ### Using Skype
 
 If you don't already have your own Skype account, please make sure you create one by going to the [Skype](https://www.skype.com/en/) website.
 
-Once you have created your account, or already have one, please share your Skype ID with the Holy Owly team. In the example below, the Skype ID is **wikihowstephanie** without the **live:**.
+Once you have created your account, or already have one, please share your Skype ID with the Holy Owly team. In the example below, the Skype ID is **wikihowstephanie** without the **live:**. You will also need to add your Skype ID to your Back Office profile.
 
 ![](https://www.wikihow.com/images/f/f1/Find-Your-Skype-ID-on-Android-Step-3.jpg)
 
