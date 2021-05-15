@@ -16,6 +16,6 @@ In addition to reviewing the material of the week or week before, your role is t
 
 ### What language should I speak?
 
-**English** of course! Use **French** only when something is not understood properly.
+**English** of course as much as possible! It may be necessary to use **French** when something is not understood properly or to explain something.
 
 
